@@ -8,5 +8,3 @@ print(big_number)
 #will get printted without underscore _
 
 print(2**10000)
-
-
