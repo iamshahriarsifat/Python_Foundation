@@ -13,4 +13,3 @@ print(str[4:]) #idx 4 to end
 print(str[:]) #full str 
 
 print(str[:10000]) #full str also but str[10000] will show an error
-

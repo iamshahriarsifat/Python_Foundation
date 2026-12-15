@@ -7,3 +7,5 @@ str="Hello World"
 str[4]='a'
 
 print(str)
+
+#it will show up and error 
