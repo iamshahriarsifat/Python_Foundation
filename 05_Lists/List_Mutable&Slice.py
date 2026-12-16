@@ -1,0 +1,1 @@
+#It's same as String indexing ,slicing , d 

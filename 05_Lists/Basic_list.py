@@ -10,5 +10,6 @@ empty_list=[]
 print(marks)
 print(frits[3])
 print(type(marks))
-print(type(empty_list))
+print(type(empty_list))  #it won't show None because it is empty list 
+                         #one kind of list 
 print(str(marks))
